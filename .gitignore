@@ -3,3 +3,10 @@ work/
 renders/
 web/beats.json
 assets/
+limitless-zoom/stills/
+limitless-zoom/stills-d3d11/
+limitless-zoom/renders/
+limitless-zoom-v2/stills/
+limitless-zoom-v2/stills-d3d11/
+limitless-zoom-v3/stills/
+limitless-5s/stills/
